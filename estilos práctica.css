@@ -1,0 +1,109 @@
+.body{
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0%;
+    text-align: center;
+    background: rgb(55, 231, 158);
+}
+header{
+   background: rgb(0, 0, 0);
+   color: rgb(54, 138, 216);
+   padding: 30px;
+   text-align: center;
+}
+nav{
+   background: rgb(0, 89, 255);
+   padding: 50px 50px;
+   display: flex;
+   justify-content: center;
+   gap: 30px;
+}
+nav :hover {
+   background:rgb(0, 89, 255) ;
+   color:rgb(63, 161, 33);
+}
+.cajahover{
+     background-color: rgb(201, 156, 99);
+     color: aqua;
+}
+.cajahover :hover{
+     background-color: rgb(88, 219, 197);
+     color: rgb(168, 168, 38);
+}
+.botonactive{
+     padding: 10px 20px;
+     background: rgb(133, 133, 73);
+     color: rgb(52, 168, 124);
+     border: none;
+     cursor: pointer;
+}
+.botonactive :active {
+     background: rgb(182, 62, 62);
+     color: rgb(175, 199, 38);
+     transform: scale(0.7);
+}
+input[type="text"]{
+    background: rgb(255, 255, 255);
+    border: 2px solid rgb(0, 89, 255);
+}
+input[type=text]:focus{
+    background-color: aqua;
+    border: 20px;
+}
+.tarjeta{
+   background-color: rgb(55, 231, 158);
+   padding: 20px;
+   margin:  20px;
+}
+.tarjeta:hover{
+   transform: scale(1.03)
+}
+.boton{
+   color: rgb(189, 122, 35);
+   background: rgb(199, 175, 41) ;
+}
+
+
+input[type="submit"]{
+       padding: 10px 15px;
+       background-color: rgb(78, 189, 74);
+       color: rgb(0, 0, 0);
+       border:2px;
+       cursor:pointer
+   }
+button :hover,
+input[type="submit"]{
+   background-color: rgb(39, 39, 39);
+   color: rgb(212, 126, 86);
+}
+form{
+   background-color: rgb(75, 117, 155);
+   color: blue;
+   display: flex;
+   flex-direction: column;
+   margin: 20px;
+   padding: 20px
+
+
+}
+details{
+    background: rgb(197, 197, 197);
+    color: rgb(94, 136, 170);  
+    cursor: pointer; 
+}
+.tittle{
+    text-align: center;
+    font-family: fantasy;
+    color: rgb(199, 175, 41);
+}
+footer{
+    text-align: center;
+    background: rgb(0, 0, 0);
+    color: rgb(109, 90, 218)
+
+}
+.interactivo:hover{
+   padding: 6px 10px;
+   border-radius: 10px;
+   background-color: aqua;
+   color: rgb(255, 255, 124);
+}
